@@ -13,7 +13,7 @@ env:
 
 jobs:
   build-ios-app:
-    runs-on: macos-14
+    runs-on: macos-26
     # Only run if lib workflow succeeded (or manual trigger)
     if: ${{ github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success' }}
     steps:
